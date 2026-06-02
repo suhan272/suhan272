@@ -1,4 +1,4 @@
-```md
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi,%20I'm%20Jangiti%20Suhan!&fontSize=50&fontAlignY=35&desc=BTech%20CSM%20%7C%203rd%20Year%20%7C%20AI%20%26%20Full-Stack%20Learner&descAlignY=55&descAlign=50&width=1500" />
 </div>
@@ -146,4 +146,3 @@ HTML • CSS • JavaScript • MongoDB • Backend
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer"/>
 </div>
-```
