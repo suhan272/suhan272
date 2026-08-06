@@ -111,3 +111,37 @@ HTML • CSS • JavaScript • MongoDB • Backend
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=suhan272&show_icons=true&theme=tokyonight" height="180"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=suhan272&theme=tokyonight" height="180"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhan272&layout=compact&theme=tokyonight"/>
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence
+- Data Analytics
+- Full Stack Development
+- MongoDB
+- Node.js
+- Advanced JavaScript
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: bunnyjangiti165@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/jangiti-suhan-3730b4377
+- 🐙 GitHub: https://github.com/suhan272
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=suhan272&color=blueviolet" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer"/>
+</div>
